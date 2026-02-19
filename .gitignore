@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.model
+*.h5
+dataset/
+face_detector/*.caffemodel
+*.jpg
+*.png
+*.jpeg
+.DS_Store
